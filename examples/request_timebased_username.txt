@@ -1,0 +1,2 @@
+GET /users/time_based?source=internal_users&username=user1 HTTP/1.1
+Host: 127.0.0.1:8000
