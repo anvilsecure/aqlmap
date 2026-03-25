@@ -2,7 +2,7 @@
 
 A command-line tool to extract information from ArangoDB through AQL (ArangoDB Query Language) injection vulnerabilities.
 
-For more information, see Anvil's blog post [Exploiting AQL Injection Vulnerabilities in ArangoDB](https://www.anvilsecure.com/blog/exploiting-aql-injection-vulnerabilities-in-arangodb).
+For more information, see Anvil's blog post [Exploiting AQL Injection Vulnerabilities in ArangoDB](https://www.anvilsecure.com/blog/exploiting-aql-injection-vulnerabilities-in-arangodb.html).
 
 ## Overview
 
